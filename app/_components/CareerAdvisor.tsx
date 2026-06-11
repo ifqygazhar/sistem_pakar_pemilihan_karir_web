@@ -18,14 +18,7 @@ interface StudentProfile {
 
 const LOADING_DURATION_MS = 2100;
 
-const CLASS_OPTIONS = [
-  "Kelas 10 SMA",
-  "Kelas 11 SMA",
-  "Kelas 12 SMA",
-  "Kelas 10 SMK",
-  "Kelas 11 SMK",
-  "Kelas 12 SMK",
-];
+const CLASS_OPTIONS = ["Kelas 10 SMA", "Kelas 11 SMA", "Kelas 12 SMA"];
 
 const stageLabels: Record<Stage, string> = {
   identity: "Profil",
